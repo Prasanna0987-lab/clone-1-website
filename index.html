@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumi — Screen-Free Homework Companion</title>
+    <meta name="description" content="Discover Lumi, the interactive screen-free companion that guides and explains, keeping your kids focused, curious, and excited about learning.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="site-header">
+        <div class="container navbar-container">
+            <a href="#" class="logo-link" id="nav-logo">
+                <span class="logo-dot"></span>
+                <span class="logo-text">lumi</span>
+            </a>
+            <nav class="main-nav" id="main-navigation">
+                <ul>
+                    <li><a href="#features" class="nav-link">Features</a></li>
+                    <li><a href="#how-it-works" class="nav-link">How it works</a></li>
+                    <li><a href="#specs" class="nav-link">Specs</a></li>
+                    <li><a href="#pricing" class="nav-link">Pricing</a></li>
+                    <li><a href="#faq" class="nav-link">FAQ</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <a href="#pricing" class="btn btn-black btn-sm" id="btn-nav-shop">Shop now</a>
+                <button class="mobile-menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section" id="hero">
+            <div class="container hero-container text-center">
+                <h1 class="hero-title animate-up">Homework time.<br>Never a chore again.</h1>
+                <p class="hero-subtitle animate-up delay-1">An interactive companion that guides and explains, keeping your kids focused and curious.</p>
+                <div class="hero-actions animate-up delay-2">
+                    <a href="#pricing" class="btn btn-blue" id="btn-hero-get">Get yours</a>
+                </div>
+                <div class="hero-image-wrapper animate-up delay-3">
+                    <img src="assets/hero_lumi.png" alt="Lumi Screen-Free Learning Robot" class="hero-product-image">
+                </div>
+            </div>
+        </section>
+
+        <!-- Lifestyle Banner Section -->
+        <section class="lifestyle-banner-section" id="lifestyle-banner">
+            <div class="container">
+                <div class="lifestyle-banner-card">
+                    <img src="assets/family_study.png" alt="Mother and child studying with Lumi" class="banner-background-img">
+                    <div class="banner-overlay-content">
+                        <h2 class="banner-title">Study habit helper, not a shortcut.</h2>
+                        <p class="banner-subtitle">Guides them to find answers themselves instead of doing it for them.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Focus Divider -->
+        <section class="focus-divider-section" id="focus-divider">
+            <div class="container text-center">
+                <h2 class="divider-title">Zero screens.<br>One hundred percent focus.</h2>
+                <p class="divider-subtitle">Designed to keep kids engaged without the distractions of tablets or phones.</p>
+            </div>
+        </section>
+
+        <!-- Interactive Path Section -->
+        <section class="interactive-path-section" id="how-it-works">
+            <div class="container grid-two-columns">
+                <!-- Left text column -->
+                <div class="path-text-card text-card-beige">
+                    <div class="card-tag">Interactive Voice</div>
+                    <h3 class="card-heading-large">One question,<br>and path forward.</h3>
+                    <p class="card-desc">Press to ask, wait to speak, and listen to the explanation. Designed to foster conversational discovery.</p>
+                    <a href="#features" class="btn btn-outline" id="btn-path-learn">Learn more</a>
+                </div>
+                <!-- Right interactive mock interface -->
+                <div class="path-demo-card text-card-dark">
+                    <div class="chat-container" id="interactive-chat">
+                        <div class="chat-header">
+                            <span class="chat-indicator active"></span>
+                            <span class="chat-title">Interactive Dialogue Demo</span>
+                        </div>
+                        <div class="chat-body" id="chat-messages">
+                            <div class="chat-bubble kid">
+                                <p>How do I solve 3x + 7 = 16?</p>
+                                <span class="bubble-meta">Kid • Voice Input</span>
+                            </div>
+                            <div class="chat-bubble lumi">
+                                <div class="typing-indicator">
+                                    <span></span><span></span><span></span>
+                                </div>
+                                <span class="bubble-meta">Lumi • Explaining...</span>
+                            </div>
+                        </div>
+                        <div class="chat-controls">
+                            <button class="chat-btn active" id="demo-restart-btn">Restart Conversation</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reports & Insights Grid -->
+        <section class="reports-section">
+            <div class="container grid-two-columns">
+                <!-- Left Card (Reports) -->
+                <div class="report-card text-card-light">
+                    <div class="card-content-wrapper">
+                        <div class="card-tag">Insights</div>
+                        <h3 class="card-heading-medium">Daily progress reports.</h3>
+                        <p class="card-desc">See what they learned, topics they found challenging, and how they've improved over time.</p>
+                        
+                        <!-- Simple visual UI mockup of reports -->
+                        <div class="report-mockup">
+                            <div class="mockup-header">
+                                <span class="mockup-date">Today's Study Summary</span>
+                                <span class="mockup-badge">Completed</span>
+                            </div>
+                            <div class="mockup-stats">
+                                <div class="stat-item">
+                                    <span class="stat-val">45m</span>
+                                    <span class="stat-lbl">Active Time</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-val">12</span>
+                                    <span class="stat-lbl">Questions</span>
+                                </div>
+                            </div>
+                            <div class="mockup-topics">
+                                <span class="topic-tag">Fractions</span>
+                                <span class="topic-tag">Solar System</span>
+                                <span class="topic-tag">Past Tense</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Right Card (App Dashboard Banner) -->
+                <div class="app-card">
+                    <img src="assets/parent_app.png" alt="Parent holding phone with companion app" class="card-background-img">
+                    <div class="card-overlay-content">
+                        <h3 class="card-heading-medium text-white">You decide when the screens stay off.</h3>
+                        <p class="card-desc text-white-muted">Control settings, customize voice tone, and view insights in the parent companion app.</p>
+                        <a href="#" class="btn btn-white" id="btn-app-download">Download App</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Educator Divider -->
+        <section class="educator-divider-section">
+            <div class="container text-center">
+                <h2 class="divider-title">Teaching<br>at the heart of the product.</h2>
+                <p class="divider-subtitle">Built in collaboration with child psychologists and educators to ensure safe, effective learning.</p>
+            </div>
+        </section>
+
+        <!-- Features 2x2 Grid -->
+        <section class="features-grid-section" id="features">
+            <div class="container grid-two-columns">
+                <!-- Card 1: Whisper Quiet -->
+                <div class="feature-card text-card-beige">
+                    <div class="card-tag">Acoustics</div>
+                    <h4 class="card-heading-medium">Incredible whisper quiet.</h4>
+                    <p class="card-desc">With silent motorized rotation and high-quality spatial audio, it is a delight in any study space.</p>
+                    <a href="#specs" class="btn btn-outline-dark" id="btn-feature-explore">Explore features</a>
+                </div>
+                
+                <!-- Card 2: Packaging shot -->
+                <div class="feature-card image-card-only">
+                    <img src="assets/lumi_packaging.png" alt="Lumi minimal design packaging" class="feature-grid-image">
+                </div>
+
+                <!-- Card 3: Helps them understand -->
+                <div class="feature-card overlay-card">
+                    <div class="card-overlay-bg"></div>
+                    <img src="assets/hero_lumi.png" alt="Lumi learning companion" class="feature-grid-image">
+                    <div class="card-overlay-text-bottom">
+                        <h4 class="card-heading-medium text-white">Helps them understand, not copy.</h4>
+                        <p class="card-desc text-white-muted">Tailored explanations adapt to their age, learning style, and school syllabus.</p>
+                    </div>
+                </div>
+
+                <!-- Card 4: Joy back to homework -->
+                <div class="feature-card image-card-with-overlay">
+                    <img src="assets/learning_focus.png" alt="Child focusing with companion" class="feature-grid-image">
+                    <div class="card-overlay-text-bottom">
+                        <h4 class="card-heading-medium text-white">Helps them find the joy back.</h4>
+                        <p class="card-desc text-white-muted">An interactive companion that turns homework frustration into exciting discovery.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Marseille & France section -->
+        <section class="origin-section">
+            <div class="container text-center">
+                <h2 class="divider-title">Designed in Marseille.<br>Made in France.</h2>
+                <p class="divider-subtitle">Premium components, sustainable materials, and ethical manufacturing practices.</p>
+            </div>
+        </section>
+
+        <!-- Privacy & Graphic section -->
+        <section class="privacy-section">
+            <div class="container grid-two-columns">
+                <!-- Left: Graphic / Lifestyle -->
+                <div class="privacy-image-card">
+                    <img src="assets/family_study.png" alt="Family values privacy" class="privacy-grid-image">
+                </div>
+                <!-- Right: Privacy Guarantee -->
+                <div class="privacy-text-card text-card-light">
+                    <div class="card-tag">Security</div>
+                    <h3 class="card-heading-medium">Your data is kept private.</h3>
+                    <p class="card-desc">We never sell your data or use it for advertising. Everything is encrypted end-to-end, and local voice processing ensures privacy stays in your home.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section class="pricing-section" id="pricing">
+            <div class="container">
+                <div class="pricing-card text-card-dark text-center">
+                    <h2 class="pricing-title">A simple model.<br>With honesty surprises.</h2>
+                    
+                    <div class="price-container">
+                        <span class="price-symbol">€</span>
+                        <span class="price-amount">49</span>
+                    </div>
+
+                    <div class="pricing-features">
+                        <span>No monthly subscription</span>
+                        <span class="bullet-dot"></span>
+                        <span>Free shipping</span>
+                        <span class="bullet-dot"></span>
+                        <span>30-day money-back guarantee</span>
+                    </div>
+
+                    <div class="pricing-product-display">
+                        <img src="assets/hero_lumi.png" alt="Lumi Package Deal" class="pricing-product-img">
+                    </div>
+
+                    <div class="pricing-actions">
+                        <a href="#" class="btn btn-white" id="btn-pricing-checkout">Buy Lumi now</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Specs & Details -->
+        <section class="specs-section" id="specs">
+            <div class="container grid-two-columns">
+                <!-- Left: Details lists -->
+                <div class="specs-details-card">
+                    <h2 class="specs-title">Specs & Details</h2>
+                    <ul class="specs-list">
+                        <li>
+                            <span class="spec-label">Dimensions</span>
+                            <span class="spec-value">110mm x 110mm x 105mm</span>
+                        </li>
+                        <li>
+                            <span class="spec-label">Weight</span>
+                            <span class="spec-value">340g</span>
+                        </li>
+                        <li>
+                            <span class="spec-label">Battery Life</span>
+                            <span class="spec-value">Up to 8 hours of active study</span>
+                        </li>
+                        <li>
+                            <span class="spec-label">Connectivity</span>
+                            <span class="spec-value">Wi-Fi (2.4GHz / 5GHz) & Bluetooth 5.0</span>
+                        </li>
+                        <li>
+                            <span class="spec-label">Audio</span>
+                            <span class="spec-value">360° spatial audio & dual far-field microphones</span>
+                        </li>
+                        <li>
+                            <span class="spec-label">Materials</span>
+                            <span class="spec-value">Biocompatible matte polycarbonate, wood accent base</span>
+                        </li>
+                    </ul>
+                    <div class="specs-actions">
+                        <a href="#pricing" class="btn btn-black" id="btn-specs-buy">Buy now</a>
+                        <a href="#" class="btn btn-link" id="btn-specs-compare">Compare all specs →</a>
+                    </div>
+                </div>
+                <!-- Right: High resolution photo of specs -->
+                <div class="specs-image-card">
+                    <img src="assets/specs_lumi.png" alt="Close up technical view of Lumi robot" class="specs-product-image">
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq-section" id="faq">
+            <div class="container">
+                <h2 class="faq-title text-center">Frequently asked<br>questions</h2>
+                <div class="faq-accordion">
+                    <!-- Item 1 -->
+                    <div class="faq-item">
+                        <button class="faq-trigger" aria-expanded="false" aria-controls="faq-ans-1">
+                            <span class="faq-question">How does the robot help with homework?</span>
+                            <span class="faq-icon"></span>
+                        </button>
+                        <div class="faq-answer" id="faq-ans-1" hidden>
+                            <p>Lumi acts as a friendly educational guide. Instead of giving answers directly, it breaks problems down step-by-step and asks guiding questions to help children understand the core concepts and find solutions themselves.</p>
+                        </div>
+                    </div>
+                    <!-- Item 2 -->
+                    <div class="faq-item">
+                        <button class="faq-trigger" aria-expanded="false" aria-controls="faq-ans-2">
+                            <span class="faq-question">What age group is it designed for?</span>
+                            <span class="faq-icon"></span>
+                        </button>
+                        <div class="faq-answer" id="faq-ans-2" hidden>
+                            <p>Lumi is designed for children aged 6 to 12. Its AI adaptively tailors explanation complexity, language style, and examples depending on the grade level configured in the parent settings.</p>
+                        </div>
+                    </div>
+                    <!-- Item 3 -->
+                    <div class="faq-item">
+                        <button class="faq-trigger" aria-expanded="false" aria-controls="faq-ans-3">
+                            <span class="faq-question">Does it require a smartphone?</span>
+                            <span class="faq-icon"></span>
+                        </button>
+                        <div class="faq-answer" id="faq-ans-3" hidden>
+                            <p>No smartphone or tablet is required for children during their study sessions. This keeps them fully focused. Parents only need a smartphone for the initial Wi-Fi setup and to access the optional dashboard app for learning insights.</p>
+                        </div>
+                    </div>
+                    <!-- Item 4 -->
+                    <div class="faq-item">
+                        <button class="faq-trigger" aria-expanded="false" aria-controls="faq-ans-4">
+                            <span class="faq-question">How do parent controls work?</span>
+                            <span class="faq-icon"></span>
+                        </button>
+                        <div class="faq-answer" id="faq-ans-4" hidden>
+                            <p>Through the parent companion app, you can set study schedules, view topics studied, customize Lumi's voice tone, monitor focus metrics, and disable response features during late hours.</p>
+                        </div>
+                    </div>
+                    <!-- Item 5 -->
+                    <div class="faq-item">
+                        <button class="faq-trigger" aria-expanded="false" aria-controls="faq-ans-5">
+                            <span class="faq-question">What is your return policy?</span>
+                            <span class="faq-icon"></span>
+                        </button>
+                        <div class="faq-answer" id="faq-ans-5" hidden>
+                            <p>We offer a 30-day money-back guarantee. If you or your child are not completely satisfied, you can return Lumi in its original packaging for a full refund. We even cover the return shipping fees.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-top">
+            <div class="footer-brand">
+                <a href="#" class="footer-logo">
+                    <span class="logo-dot"></span>
+                    <span class="logo-text">lumi</span>
+                </a>
+                <p class="footer-tagline">Making homework time screen-free and delightful.</p>
+            </div>
+            <div class="footer-links-grid">
+                <div class="footer-links-col">
+                    <span class="footer-col-title">Product</span>
+                    <ul>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#how-it-works">How it works</a></li>
+                        <li><a href="#specs">Specifications</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-col">
+                    <span class="footer-col-title">Company</span>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Press</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-col">
+                    <span class="footer-col-title">Resources</span>
+                    <ul>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#">Support</a></li>
+                        <li><a href="#">Parent Guide</a></li>
+                        <li><a href="#">Educator Kit</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-col">
+                    <span class="footer-col-title">Legal</span>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Safety Guidelines</a></li>
+                        <li><a href="#">GDPR / COPPA</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p class="copyright-text">&copy; 2026 Lumi Inc. All rights reserved. Designed in Marseille. Made in France.</p>
+            <div class="footer-social-links">
+                <a href="#" aria-label="Twitter">Twitter</a>
+                <a href="#" aria-label="Instagram">Instagram</a>
+                <a href="#" aria-label="LinkedIn">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>
